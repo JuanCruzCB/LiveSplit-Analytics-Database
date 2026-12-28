@@ -9,7 +9,7 @@ def setup_logging() -> None:
     """
     Sets up logging configuration for the application.
     """
-    log_format = "{time:DD/MM/YYYY hh:mm:ss A} - {name} - {level} - {message}"
+    log_format = "[{time:YYYY-MM-DD HH:mm:ss.SSS}] [{level}] [{name}:{line}] {message}"
 
     logger.remove()
 
